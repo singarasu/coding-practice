@@ -81,4 +81,34 @@ employee_id,name,department,salary
 103,traver,dopeguy,20000
 104,jason,plumber,30000
 
-			
+create table employees (
+employees_id int primary key,
+name varchar(50),
+department varchar(50),
+salary int
+);
+
+insert into employees value
+(01,'singeh','it',10000),
+(02,'siva','pm',20000),
+(03,'nivash','it',10000),
+(04,'murugar','pm',30000);
+USE practice_db;
+
+SELECT * FROM employees;
+
+---OUTPUT---
+employees_id,name,department,salary
+1,singeh,it,10000
+2,siva,pm,20000
+3,nivash,it,10000
+4,murugar,pm,30000
+
+select * from employees where department ='it';
+
+---output---
+employees_id,name,department,salary
+1,singeh,it,10000
+3,nivash,it,10000
+
+		
