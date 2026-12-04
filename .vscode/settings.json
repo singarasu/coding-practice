@@ -1,0 +1,17 @@
+{
+  "sqltools.codelensLanguages": [
+    "sql"
+  ],
+  "sqltools.connections": [
+    {
+      "name": "Local MySQL",
+      "driver": "MySQL",
+      "server": "localhost",
+      "port": 3306,
+      "database": "practice_db",
+      "username": "root",
+      "askForPassword": true,
+      "previewLimit": 50
+    }
+  ]
+}
