@@ -111,4 +111,10 @@ employees_id,name,department,salary
 1,singeh,it,10000
 3,nivash,it,10000
 
+select * from employees where salary = 10000;
+
 		
+---output---
+employees_id,name,department,salary
+1,singeh,it,10000
+3,nivash,it,10000
