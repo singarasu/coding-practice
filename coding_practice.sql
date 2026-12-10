@@ -118,3 +118,32 @@ select * from employees where salary = 10000;
 employees_id,name,department,salary
 1,singeh,it,10000
 3,nivash,it,10000
+
+
+#---day one for data analyst--- 
+
+create table Employee (
+Employee_ID int primary key,
+name varchar(50),
+department varchar(50),
+salary int,
+city varchar(50)
+);
+
+insert into Employee value
+(101,'singeh','iT',50000,'tirupur'),
+(102,'siva','analyst',40000,'cbe'),
+(103,'kumar','PM',45000,'tup'),
+(104,'taureau','hr',30000,'cbe'),
+(105,'pandi','research',40000,'tup');
+
+select * from employee;
+
+#---Output---
+
+Employee_ID,name,department,salary,city
+101,singeh,iT,50000,tirupur
+102,siva,analyst,40000,cbe
+103,kumar,PM,45000,tup
+104,taureau,hr,30000,cbe
+105,pandi,research,40000,tup
