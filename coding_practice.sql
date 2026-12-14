@@ -147,3 +147,64 @@ Employee_ID,name,department,salary,city
 103,kumar,PM,45000,tup
 104,taureau,hr,30000,cbe
 105,pandi,research,40000,tup
+
+---DAY 02---
+
+SELECT DISTINCT Department
+FROM Employees;
+
+---output---
+
+Department
+iT
+analyst
+PM
+hr
+research
+
+
+SELECT DISTINCT City
+FROM Employees;
+
+---output---
+
+City
+tirupur
+cbe
+tup
+
+
+SELECT DISTINCT Name
+FROM Employees;
+
+---output---
+
+Name
+singeh
+siva
+kumar
+taureau
+pandi
+
+SELECT DISTINCT Department, City
+FROM Employees;
+
+
+---output---
+
+Department,City
+iT,tirupur
+analyst,cbe
+PM,tup
+hr,cbe
+research,tup
+
+
+SELECT COUNT(DISTINCT Department)
+FROM Employees;
+
+
+---output---
+
+"COUNT(DISTINCT Department)"
+5
