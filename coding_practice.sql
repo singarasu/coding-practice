@@ -208,3 +208,21 @@ FROM Employees;
 
 "COUNT(DISTINCT Department)"
 5
+
+
+---DAY 3---
+
+SELECT *
+FROM Employees;
+
+SELECT Name, Salary
+FROM Employees;
+
+SELECT Employee_ID, Department
+FROM Employees;
+
+SELECT DISTINCT Department
+FROM Employees;
+
+SELECT Name, Department, City
+FROM Employees;
